@@ -4,7 +4,6 @@
 #include "cuda_runtime.h"
 #include "device_launch_parameters.h"
 #include <iostream>
-#include <cstdlib>
 
 __global__ void add(float *a, float *b, float *c) {
     c[threadIdx.x] = a[threadIdx.x] + b[threadIdx.x];
